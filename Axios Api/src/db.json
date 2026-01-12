@@ -1,0 +1,32 @@
+{
+  "post": [
+    { "id": 1, "title": "Backend Concepts", "body": "Understanding servers and databases." },
+    { "id": 2, "title": "Sample Post One", "body": "This is a dummy post body." },
+    { "id": 3, "title": "Learning Database", "body": "Dummy data helps in testing apps." },
+    { "id": 4, "title": "API Testing", "body": "This post is used for API practice." },
+    { "id": 5, "title": "JSON Example", "body": "Simple JSON structure with posts." },
+    { "id": 6, "title": "Frontend Basics", "body": "Learning HTML CSS and JavaScript." },
+    { "id": 7, "title": "Backend Concepts", "body": "Understanding servers and databases." },
+    { "id": 8, "title": "REST API", "body": "APIs help apps communicate with servers." },
+    { "id": 9, "title": "Testing Data", "body": "Dummy data is useful for testing." },
+    { "id": 10, "title": "Web Development", "body": "Building websites using modern tools." },
+    { "id": 11, "title": "JSON Practice", "body": "Practicing JSON format and structure." },
+    { "id": 12, "title": "Database Design", "body": "Designing tables and relationships." },
+    { "id": 13, "title": "Authentication", "body": "Login and signup features explained." },
+    { "id": 14, "title": "Performance Tips", "body": "Improving app speed and efficiency." },
+    { "id": 15, "title": "Debugging", "body": "Finding and fixing errors in code." }
+  ],
+  "items": [
+    { "id": 1, "name": "Apple", "color": "Red", "vitamin": "Vitamin C" },
+    { "id": 2, "name": "Banana", "color": "Yellow", "vitamin": "Vitamin B6" },
+    { "id": 3, "name": "Orange", "color": "Orange", "vitamin": "Vitamin C" },
+    { "id": 4, "name": "Grapes", "color": "Purple", "vitamin": "Vitamin K" },
+    { "id": 5, "name": "Mango", "color": "Yellow", "vitamin": "Vitamin A" },
+    { "id": 6, "name": "Strawberry", "color": "Red", "vitamin": "Vitamin C" },
+    { "id": 7, "name": "Kiwi", "color": "Green", "vitamin": "Vitamin C" },
+    { "id": 8, "name": "Pineapple", "color": "Brown", "vitamin": "Vitamin C" },
+    { "id": 9, "name": "Blueberry", "color": "Blue", "vitamin": "Vitamin K" },
+    { "id": 10, "name": "Papaya", "color": "Orange", "vitamin": "Vitamin A" }
+  ],
+  "users": []
+}
