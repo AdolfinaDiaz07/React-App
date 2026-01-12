@@ -1,0 +1,13 @@
+
+.card {
+  border: 1px solid #999;
+  width: 220px;
+  padding: 15px;
+  text-align: center;   /* 👈 centers text + button */
+}
+
+.card img {
+  display: block;       /* 👈 needed to center image */
+  margin: 0 auto;       /* 👈 centers image */
+  width: 150px;
+}
